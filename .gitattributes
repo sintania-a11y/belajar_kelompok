@@ -1,0 +1,6 @@
+# Enforce LF for CSV data files in the repository
+data/*.csv text eol=lf
+
+# Optional: ensure source files use LF as well
+*.py text eol=lf
+*.md text eol=lf
